@@ -22,3 +22,9 @@ apt install curl
 ``
 apt install wget
 ``
+
+一键开启BBR+FQ：
+
+``
+echo -e "\nnet.core.default_qdisc=fq\nnet.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf && sysctl -p && sysctl net.ipv4.tcp_congestion_control
+``
